@@ -1,0 +1,232 @@
+Disaster Recovery Plan
+
+
+
+
+​
+Contents
+
+Purpose......................................................................................................................................................... 3
+Scope............................................................................................................................................................ 3
+Workday Production Support and Service Level Availability Policy (SLA)..................................................... 3
+Disaster Recovery Declaration...................................................................................................................... 3
+Disaster Recovery - Customer Communications.......................................................................................... 4
+Workday Data Centers and Disaster Recovery Sites.....................................................................................4
+Private Cloud - Disaster Recovery Strategy...................................................................................................5
+Public Cloud (Multi AZ) - Disaster Recovery Strategy................................................................................... 5
+Disaster Recovery Testing.............................................................................................................................5
+Reference...................................................................................................................................................... 6
+Version Table................................................................................................................................................. 6
+
+
+
+
+​                                                                Workday Confidential​                                                                           2
+Purpose
+This document outlines the essential recovery steps taken in response to an unplanned
+event that causes Workday’s Services to become unavailable in the Production
+environment.
+
+
+Scope
+This plan encompasses unplanned events that impact the availability of tenants running
+in the Production environment for Workday Enterprise Products. This plan does not cover
+tenants running in Non-Production environments, e.g., Sandbox, Sandbox Preview, or
+Implementation. Disaster Recovery for other products, including Workday Adaptive
+Planning, Workday Strategic Sourcing, and Workday VNDLY, is addressed in
+product-specific disaster recovery plans.
+
+
+Workday Production Support and Service Level
+Availability Policy (SLA)
+Workday’s Service is based on a multi-tenanted operating model that applies common,
+consistent management practices. This common operating model allows Workday to
+provide the high level of service reflected in our business agreements. This document
+(the “SLA”) communicates Workday’s Production Support and Service Level Availability
+Policy for its customers. Capitalized terms, unless otherwise defined herein, shall have
+the same meaning as in the primary Service subscription agreement between Workday
+and Customer (“MSA”).
+
+
+Disaster Recovery Declaration
+The incident management team will identify the incident through system monitoring or
+customer escalation and initiate Workday's Major Incident Management process. The
+team will evaluate the situation by conducting a technical review and analyzing recent
+system changes or activities. Product and Technology (P&T) along with Customer
+Support resources and leaders will be engaged as needed.
+
+The following will be evaluated by Product & Technology and Customer Support
+resources and leaders:
+
+    ●​ Scope of the incident, including number of customers impacted
+    ●​ Customer-facing impact
+    ●​ Status of troubleshooting activities
+    ●​ Time to recover services at the primary site or Availability Zone (AZ) versus time
+       to recover services at the secondary site or alternate AZ
+
+
+
+​                                    Workday Confidential​                                  3
+Workday will always evaluate the fastest path to service restoration. This may mean fixing
+in place or moving services to an alternative AZ or secondary site.
+
+The incident management team will conduct hourly evaluations of the impact to
+determine if the Disaster Recovery Process should be initiated. During these evaluations,
+engineers will troubleshoot and simultaneously prepare for Disaster Recovery to ensure
+that, if the decision is made to initiate, they can trigger it immediately.
+
+
+Disaster Recovery - Customer Communications
+During an event of Disaster Recovery:
+    We keep customers informed through
+
+      1.​ Community Alerts: Updates on the progress every 30 minutes to 1 hour [See
+          Details]
+      2.​ Proactive Notifications
+      3.​ Customer Case Updates
+
+Post-Incident Activities:
+Providing documented root cause analysis (RCA) and case communication is standard
+for all major incident and disaster event types after the event has concluded.
+
+The RCA document will be shared from the community alert within 10 business days after
+the event. The customer-facing RCA documentation will be approved by the P&T
+Co-President & Chief Customer Officer before it is attached to the community alert [See
+Details].
+
+
+Workday Data Centers and Disaster Recovery Sites
+Production, Non-Production and Disaster Recovery Data Center locations are listed here
+[see details].
+
+Workday currently uses co-location data center facilities and hyperscalers, i.e., Amazon
+Web Services (AWS) or Google Cloud Platform (GCP), to host applications. We use the
+term “private cloud” to refer to the co-location data centers and “public cloud” to refer to
+hyperscaler environments.
+
+Your tenant is hosted either in a private cloud or in a public cloud data center. You can
+confirm the hosting type and hosting location for your organization’s Workday tenant by
+following the instructions to “Verify Your Production and Non-Production Data Center” in
+this article.
+
+Due to the enhanced performance and resiliency of the hyperscaler environments,
+Workday is actively migrating tenants from the private cloud environments to the public
+cloud environments. More information on this migration is available in this article.
+
+
+
+
+​                                    Workday Confidential​                                     4
+Private Cloud - Disaster Recovery Strategy
+Workday maintains secondary data centers (Disaster Recovery sites) with remote replica
+databases and a copy of the current production software, including the operating system,
+system software, Workday software, and corresponding configurations. The production
+databases have remote replica databases at the secondary site as well. The capacity of
+the secondary data center is maintained on par with the production data center to provide
+a similar customer experience.
+
+The decision to failover to the secondary data center will be based on several factors,
+including time to recover services at the primary site based on available information at
+the time of the event versus the time to recover services at the secondary site.
+
+If a disaster recovery is declared for a Private Cloud data center, the failover process
+involves several steps, including shutting down services, promoting the secondary
+database to primary, modifying network infrastructure, and bringing up services and
+tenants in the secondary data center. The time required to complete failover may differ
+depending on the data center.
+
+Public Cloud (Multi AZ) - Disaster Recovery Strategy
+Due to the enhanced resiliency of public cloud, including multiple availability zones (AZ)
+combined with auto-scaling, Workday is continuing to expand its Public Cloud presence.
+
+Each Public Cloud region consists of a minimum of three, isolated, and physically
+separate availability zones (AZs) within a geographic area. All three AZs are physically
+separated by a meaningful distance, while maintaining a proximity no greater than 100
+km (60 miles) for performance reasons. More information on public cloud regions is
+available from [AWS] & [GCP].
+
+In a Multi AZ configuration, the customer tenants and services are distributed across
+three AZs. In an event of AZ failure, all services distributed across multiple AZs will
+continue operating, using the capacity of the surviving AZs.
+
+To protect against an extended primary region failure, customer data is replicated to a
+secondary geographically separate region where available from the hyperscaler
+[secondary - data replication location]. In the event of a regional outage Workday may
+decide to rebuild the customer environment in the secondary region based on guidance
+from the public cloud hyperscaler.
+
+
+Disaster Recovery Testing
+Workday conducts Disaster Recovery tests twice a year for all Private and Public Cloud
+data centers.
+
+To verify the effectiveness of our automation and processes, we conduct a test in a
+production-like testing environment for the Public Cloud (Multi AZ) data center. Due to
+
+
+
+​                                    Workday Confidential​                                   5
+the consistent architecture of Multi AZ data centers across all locations, the results from
+this test will be applicable to all Multi AZ data centers.
+These tests are performed shortly after each Workday release in each of our Production
+data centers. Workday publishes the results of the most recent tests to the community no
+later than June (after R1 release) and January (after R2 release). These results are
+available on Workday Community for your reference [Test Results].
+    If you wish to see results from previous tests, please submit a case to Workday Support.
+
+
+
+
+Reference
+      1.​ Disaster Recovery FAQ - [see details]
+      2.​ Public Cloud Migration Strategy - [see details]
+      3.​ Private versus Public Cloud Architecture - [see details]
+      4.​ Service Availability Reports - [see details]
+      5.​ Workday Service Level Availability (SLA) Policy - [see details]
+
+
+
+
+Version Table
+    Version Number                                  Date
+
+    1.0                                             April 2025
+
+
+
+
+​                                      Workday Confidential​                                   6
+Approval: (This table will be removed before publishing)
+
+    Team                                      Name               Approval with Date
+
+    SVP, IPE (Final Approval)                 Campbell Webb      CW gave his approval on
+                                                                 slack
+
+                                                                 Campbell Webb
+                                                                 Campbell Webb
+                                                                  11:23 AM
+                                                                 Approved.
+
+
+
+    VP, Customer Support                      Marie Palmer       Approved 03/24/2025
+
+    VP, IPE SRE                               Fred O’Sullivan    Approved 03/25/2025
+
+    IPE (Architect)                           Ravi Uppalapati    Approved 03/27/2025
+    Sr Dr, Cybersecurity Risk &               Leo Chen           Approved 03/31/2025
+    Compliance
+    Chief Trust Office - North America        Eileen Smyth       Approved 03/31/2025
+
+    Edits made - Removed single / cross Bernil Quadros &         Feb 12, 2026
+    region section. Removed customer    Marie Palmer
+    webinar and improved the language                            Approved by Marie Palmer
+    on declaration.
+
+
+
+
+​                                        Workday Confidential​                              7
+​   Workday Confidential​   8
+

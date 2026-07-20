@@ -1,0 +1,186 @@
+                                      UNIVERSAL SERVICE LEVEL AVAILABILITY
+                                              AND SUPPORT POLICY
+This document communicates Workday’s Production Service Level Availability and Production Support Policy (SLA) for
+customers. Unless otherwise defined below, capitalized terms have the same meaning as in the primary subscription
+agreement between Workday and Customer.
+A)         SERVICE LEVEL AVAILABILITY
+1.         Service Availability
+
+     Product Line                                                                                     Monthly Uptime Percentage
+
+     All Workday Service product lines except as listed below                                                   99.9%
+
+     HiredScore                                                                                                 99.5%
+
+2.         Service Availability Calculation
+
+                                             Monthly Service Availability Calculation
+
+                      !"#$% − ()*%$))+, -.#$/+ − 01ℎ+,.%+, 3$4)#+)$)1+
+                  !             !"#$% − 01ℎ+,.%+, 3$4)#+)$)1+
+                                                                       " × 100% ≥ '()*ℎ,- ./*012 32452)*672
+
+
+            Term                                                                Definition
+                               Total minutes in the month (except for HiredScore, during HiredScore Hours: 6 a.m. to 8 p.m.
+ Total
+                               Monday - Friday (CT), excluding holidays)
+                               Total minutes that the Service is not available in the calendar month (for HiredScore, during
+                               Hiredscore Hours), outside of the Scheduled Maintenance window. If actual maintenance
+ Unplanned Outage              exceeds the time allotted for Scheduled Maintenance, the excess time is considered an
+                               Unplanned Outage. If actual maintenance is less than time allotted for Scheduled Maintenance,
+                               that time is not applied to offset any Unplanned Outage time for the month.
+                               Total minutes of scheduled maintenance in the calendar month. Details are available at
+ Scheduled
+                               https://community.workday.com/node/521701 or in Product Terms. Workday may make
+ Maintenance
+                               changes with 30 days advance notice, provided the maintenance window is not extended.
+                               The measurement point for Service Availability is the availability of the Production Instances in
+ Measurement Point             a distinct Production Service environment at the Production data center’s Internet connection
+                               points.
+
+
+3.         Scheduled Maintenance
+
+ Product Line                                           Scheduled Maintenance will not exceed:
+
+ All Workday Service product lines                           ●    3 hours (for Paradox, 4 hours) for weekly maintenance, plus
+                                                             ●    4 hours for monthly maintenance, plus
+                                                             ●    4 hours for quarterly maintenance.
+
+
+
+
+©2026 Workday, Inc.                                                                                                      Page 1 of 4
+                                            Universal Service Level Availability and Support Policy
+                                                         Last Updated June 4, 2026
+4.      Service Response Commitment
+
+ Product Line                                                  Service Response Commitment
+
+ All Workday Service product lines except as listed            (1) a minimum of 50% of online transactions in one second
+ below                                                         or less and
+                                                               (2) at least 90% in 2.5 seconds or less.
+
+ Contract Intelligence and Contract Lifecycle                  Not Applicable
+ Management, HiredScore, Paradox, Planning
+
+
+ Term                    Definition
+
+ Service Response        The processing time of the Production Instance in a distinct Production Service environment in
+                         the Production data center to complete transactions submitted from a web browser. This
+                         Service Response commitment excludes online requests processed via background jobs,
+                         Workday Web Services, Innovation Services, AI features including Enhanced Features, Early
+                         Access features, or as analytics.
+
+ Measurement             The time required to complete the request is measured from the point in time when the request
+                         has been fully received by the encryption endpoint in the Production data center until the
+                         response begins to be returned for transmission to Customer. Customer may impact its own
+                         Service Response time by launching custom reports and integrations in excess of the limits set
+                         forth on Community. Workday may enforce reasonable and documented system limits to serve
+                         as guardrails for the Service where these reports and integrations negatively impact Service
+                         Response.
+
+5.      Production Disaster Recovery
+Workday maintains its Disaster Recovery Plan and tests it once every six months. A summary of the most recent test results
+is available on Community.
+
+ Product Line                          Recovery Time Objective (RTO)                      Recovery Point Objective (RPO)
+                                       measured from the time that the                    measured from the time that the first
+                                       Workday Production Instance                        transaction is lost until the Workday
+                                       becomes unavailable until it is                    Production Instance becomes
+                                       available again                                    unavailable
+
+ All Workday Service product lines     12 hours                                           1 hour
+ except as listed below
+
+ Contract Intelligence and             24 hours                                           6 hours
+
+ Contract Lifecycle Management
+
+ HiredScore                            12 hours                                           Not Applicable
+
+ Paradox                               24 hours                                           24 hours
+
+
+B)      PRODUCTION SUPPORT POLICY
+1.      Case Submittal and Reporting
+
+©2026 Workday, Inc.                                                                                                      Page 2 of 4
+                                      Universal Service Level Availability and Support Policy
+                                                   Last Updated June 4, 2026
+Workday will work diligently toward resolution of a support request taking into consideration its severity and impact on the
+Customer’s business operations, but does not provide specific resolution commitments. Workday only supports functionality
+that is made generally available by Workday as part of the Service in Production use. Customer Named Support Contacts
+who are trained on the Workday products may submit cases to Workday Support via Community.
+2.       Severity Levels and Actions
+
+ Severity Level (as proposed by Customer                       Customer Action                   Workday Action
+ and verified by Workday)
+
+ 1 - The Service is unavailable or prevents vital              Remain accessible for             Response Action: Work to resolve the
+ business processes. No workaround exists.                     troubleshooting until             problem and will provide status changes.
+                                                               resolved.
+ Examples: timely payroll processing, tax payments, entry
+ into time tracking, financials closing (month-end, quarter-
+                                                                                                 Escalation: If not resolved within 1 hour,
+ end or year-end), payment of supply chain invoices or                                           escalate to the appropriate team and treat
+ creation of purchase orders, processing of candidate                                            with higher priority than ongoing support,
+ applications, issues that prevent financial aid                                                 development, and operations initiatives.
+ disbursements, admissions, and registration activity of
+ students.
+
+ 2 - Prevents completion of a critical business                Same as Severity Level            Response Action: Same as Severity
+ process with a significant impact. No                         1.                                Level 1.
+ workaround exists.
+                                                                                                 Escalation: If not resolved within 6 hours
+                                                                                                 and at Customer’s request, same as
+                                                                                                 Severity Level 1.
+
+ 3 - Prevents completion of an important                       Respond to Workday’s              Response Action: If a fix is required, add
+ business process that impacts Customer’s                      requests for information          it to the development queue, suggest a
+ business operations. A workaround exists but                  and implement                     workaround, and provide status updates.
+ is not optimal.                                               recommended solutions             Upon request, escalate to the appropriate
+                                                               in a timely manner.               team.
+
+ 4 - Delays completion of a non-critical                       Same as Severity Level            Response Action: Same as Severity
+ business process. A workaround exists.                        3.                                Level 3.
+
+ 5 - Non-system issues and general requests.                   Same as Severity Level            Response Action: Respond to the request
+ Examples: Named Support Contact changes and                   3.                                and provide updates.
+ reports.
+
+
+3.       Standard Support Response Commitment (starting when the case is logged until Workday responds or escalates
+internally)
+
+              Severity Level                                                 Workday Response Commitment
+
+                       1                                           1 hour / 7 days a week (Paradox: Monday - Friday)
+
+                       2                                                           6 hours / Monday - Friday
+
+                       3                                                           24 hours / Monday - Friday
+
+                       4                                                           24 hours / Monday - Friday
+
+                       5                                                           48 hours / Monday - Friday
+
+
+C)       SLA SCOPE.
+©2026 Workday, Inc.                                                                                                              Page 3 of 4
+                                                Universal Service Level Availability and Support Policy
+                                                             Last Updated June 4, 2026
+Workday is not responsible for: (1) issues attributable to Customer’s acts or omissions, including failure to use the Service
+in a manner consistent with the Documentation; (2) factors or other unforeseeable events outside Workday’s reasonable
+control; (3) issues from Customer’s or third party’s software, hardware, or services; and (4) any applications developed
+pursuant to the Workday Developer Program.
+
+
+
+
+©2026 Workday, Inc.                                                                                              Page 4 of 4
+                                       Universal Service Level Availability and Support Policy
+                                                    Last Updated June 4, 2026
+

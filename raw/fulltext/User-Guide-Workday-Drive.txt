@@ -1,0 +1,1082 @@
+              Workday Drive
+                                   Product Summary
+
+
+                                    May 28, 2026
+
+
+
+
+This content is not part of the Workday Administrator Guide and is subject to further change.
+                                                                                                Workday Drive | Contents | ii
+
+
+
+
+        Contents
+
+        Summary of User Guide Changes - Drive.......................................................... 3
+
+        Concept: About Folders in Drive......................................................................... 3
+
+        Concept: Managing Files and Folders in Drive...................................................5
+
+        Reference: Comparison of File Sharing and Folder Sharing Options............... 11
+
+        Reference: File Actions in Drive Based on File Type....................................... 12
+
+        Reference: File Actions in Drive Based on Permissions................................... 16
+
+        Reference: Folder Actions in Drive Based on Permissions...............................18
+
+        Reference: Mobile Features and Usability Notes for Drive............................... 20
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                              Workday Proprietary and Confidential
+                                                                        Workday Drive | Summary of User Guide Changes - Drive | 3
+
+
+
+
+        Summary of User Guide Changes - Drive
+             This table describes updates to the User Guide within the past year. We update the User Guide when new
+             features impact the product user interface and when editorial changes improve content quality.
+             This page is intended to be a summary of content changes in the User Guide, and is not a full list of new
+             features. If a new feature results in a change to only the Administrator Guide content, that change isn't
+             described here.
+
+               Date                Notable Content Changes
+               March 2024          Workday 2024R1 base version. No notable changes.
+               September           Workday 2023R2 base version. No notable changes.
+               2023
+
+
+
+        Concept: About Folders in Drive
+             It's important to understand the rules associated with file and folder ownership and sharing.
+
+             Folder Sharing Access and Permissions
+             Sharing a folder is an easy way to share a group of items as 1 action. When you share a folder with a user
+             or group, you give them edit, comment, or view access to all the files and subfolders in that folder. You can
+             share a folder if you own the folder or you have edit access to the folder. Folder owners might or might not
+             own the items in the folder.
+             Keep in mind that if a user has access to a particular item in a folder because the folder was shared with
+             them, you can't remove the user's access to the individual item; the X selection doesn't display for that user
+             in the Who Has Access tab.
+             If you leave the company and your Workday status changes to terminated, any items that you owned and
+             shared will remain available to the people you shared them with. Administrators can transfer ownership to
+             another user.
+             As the owner of a folder, if you give edit permission to another user for that folder, they can add items to
+             the folder; that user owns the created item.
+             Sharing permissions are either explicit or inherited:
+                •     When you share a folder with a user or group, you're giving explicit access to it.
+                •     When a user or group gains access to an item in a shared folder, or to a subfolder in the shared
+                      folder, this access is called inherited access.
+             If you want to give a user different levels of permission at different levels of a folder/file hierarchy, we
+             recommend giving view permission at the higher level of the hierarchy and edit permission for individual
+             files at the lower level. If a user has edit permission at a higher level, they can change their own lower level
+             view permission to an edit permission.
+
+             Moving Items Into and Out of Shared Folders
+             Users can move any items that either they own, or items in a folder that they can edit.
+             Users can move items to a folder they own or can edit, or to the Drive home view. If a user with shared edit
+             access to a folder moves an item to their own folder, they continue to have access to the item. If a user
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                                      Workday Proprietary and Confidential
+                                                                                 Workday Drive | Concept: About Folders in Drive | 4
+
+
+
+             moves an item to their Drive home but the item isn't owned by them and wasn't explicitly shared with them,
+             they lose access to the item.
+             Users with access to an item will have the same access permission when the item moves into a shared
+             folder.
+             When a user moves an item out of a folder, Drive removes any share settings that were previously applied
+             at the folder level.
+
+             Removing (Moving to Trash) Drive Items
+             These rules apply when removing items (placing them in the Trash), including items in shared folders:
+                •   Only an owner can remove a file or folder.
+                •   Removing an item removes all its share permissions.
+                •   Restoring an item doesn't restore its share permissions.
+                •   If a workbook was originally created from an integrating application such as Workday Payroll or
+                    Planning, you can remove the workbook only if you disable the entry area first. Some integrating
+                    applications refer to disabling the entry area as locking.
+                •   After removing a workbook, you can restore it only if you're the owner.
+             Drive administrators can permanently delete some types of Drive items by accessing the Drive Permanent
+             File Delete task.
+
+             Transferring Ownership of Individual Files or Folders
+             This section describes transferring ownership of items using the Transfer Ownership drop-down list in the
+             Share dialog. Any Drive user who owns items can do this action.
+             Make sure that you already shared the file or folder with the person that you want to transfer ownership
+             to. Then select to Share the item, and select Transfer Ownership in the permissions drop-down list for that
+             user.
+             Only individual users (not groups) can own items in Drive.
+             When you transfer a folder, only the items in the folder that you own are transferred; non-owned items in
+             the folder keep their existing ownership.
+             When you transfer ownership of a folder or file:
+                •   Workday preserves the sharing settings and folder hierarchy for the transferred item.
+                •   Your permission level for the item changes to Can Edit.
+                •   The new owner can remove your access.
+                •   If the transferred item is a Worksheets workbook:
+                       •   You won't be able to edit any protected ranges.
+                       •   Worksheets cancels any existing live data update schedules; the new owner must create a
+                           new schedule.
+
+             Ownership Transfer by an Administrator
+             When an administrator transfers ownership of items:
+                •   Workday preserves the sharing settings and folder hierarchy for the transferred items.
+                •   For transferred folders, Workday removes the folder hierarchy above the transferred folder (the
+                    folder containing the transferred folder), but the hierarchy remains unchanged for items inside the
+                    shared folder.
+                •   For transferred folders, items that are owned by others are not transferred (those users retain their
+                    ownership).
+                •   The original owner loses all permission for the item.
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                                     Workday Proprietary and Confidential
+                                                                     Workday Drive | Concept: Managing Files and Folders in Drive | 5
+
+
+
+                •   For transferred Worksheets workbooks, Worksheets cancels any existing live data update
+                    schedules; the new owner must create a new schedule.
+
+             Copying Files
+             When you copy a file in Drive, you can select the destination folder for the copy by searching for it or
+             navigating to it. If you don't select a destination, then the destination is the location of the original file. When
+             you're copying an item from within one of the integrating products, such as copying a workbook from the
+             Worksheets user interface or a presentation from Slides, the default destination might vary from what you
+             see in Drive.
+             You can't copy folders.
+
+
+        Concept: Managing Files and Folders in Drive
+             This table summarizes the primary actions that you can do with files and folders in Drive, if:
+                •   You have the appropriate permissions.
+                •   The administrator selected to manage that file type when setting up Drive.
+                •   Drive supports the action for that file type.
+                •   The application (such as Workday Slides or Workday Worksheets) is available on your system.
+             The table also lists actions you can do to customize the Drive user interface.
+             Available actions can vary depending on whether you're using the mobile app or the web browser. The
+             table lists actions that are available on the web browser.
+
+               Action                      Notes
+               Upload files                Select Add New > Upload, or drag one or more files into the Drive page.
+               Convert files to            Drive automatically converts uploaded files to Worksheets workbooks if the
+               Worksheets workbooks        file has the type XLS, XLSX, CSV, or HTML.
+                                           Drive automatically scans items for viruses when you upload them. Virus
+                                           scanning doesn't apply to media files (videos and packaged content).
+               Create Worksheets           From Drive, select Add New > Workbook to create a new blank workbook.
+               workbook
+                                           From a Workday report, select Export to Worksheets to export Workday
+                                           report data to create a new workbook.
+               Create Workday Slides       Select Add New > Presentation.
+               presentation
+               Create Workday Docs         Select Add New > Document Template.
+               document template
+               Create a discovery          Select Add New > Discovery Board.
+               board
+               Create a notification       Select Add New > Notification Template.
+               template
+               Preview or open a file      Select an item and then click Open, or double-click the item.
+                                           You can preview these item types:
+                                               •   DOC
+                                               •   DOCX
+                                               •   GIF
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                                         Workday Proprietary and Confidential
+                                                                     Workday Drive | Concept: Managing Files and Folders in Drive | 6
+
+
+
+
+               Action                      Notes
+                                              •    JPEG
+                                              •    JPG
+                                              •    PDF
+                                              •    PNG
+               Download a file             Download options depend on whether download is enabled for that particular
+                                           file type:
+                                              •    For supported items, select the item and then click Download.
+                                              •    For item types that don't have a viewer or previewer, when you double-
+                                                   click the item name you can download it.
+                                              •    For item types such as workbooks, Slides presentations, and
+                                                   notification templates, open the item and select File > Download As,
+                                                   then select an available file type.
+               Filter the display of       Select one of the views along the left side of the home page to see items
+               items                       in those categories, or click the Filter button at the top right for additional
+                                           filtering options. Note that the My Files view is merely a filter that shows
+                                           items you own; we don't recommend using this view for managing Drive
+                                           items.
+               Share a file using a link   You can share a file with many users at once by giving them a link, which you
+               (URL)                       generate in the Share dialog.
+                                           For each item that you want to share, make sure the recipient has permission
+                                           to access that type of item in Workday. Example: If you want to share a
+                                           Worksheets workbook, the person you're sharing with must have access to
+                                           the Workday Worksheets product.
+                                              1. Select a file in Drive, and click Share.
+                                              2. Enable the Link Sharing option if it isn't already enabled. The ability to
+                                                 use link sharing is a system setting. If you don't see the option, check
+                                                 with your administrator to ensure that it's enabled.
+                                              3. Select the permission level. Everyone who accesses the file using the
+                                                 link will have this level of access to the file.
+                                              4. Click Copy Link. Give this URL to people you want to share the file
+                                                 with.
+                                           When using link sharing, consider:
+                                              •    Drive supports link sharing for all Drive file types except discovery
+                                                   boards. You can't share folders using a link.
+                                              •    Some items (such as Worksheets workbooks or notification templates)
+                                                   require additional security permissions in order for the sharing recipient
+                                                   to view them.
+                                              •    Unlike sharing with individual users, when you share an item using
+                                                   a link, Workday doesn't send notifications. You might want to notify
+                                                   people that you shared an item with them; for example, you can email
+                                                   them a link.
+                                              •    If you enable link sharing for an item, any user with access to the
+                                                   related application can access the item if they have the URL.
+                                              •    In Drive, files that you share using a link display a Link icon next to the
+                                                   Who Has Access avatars. You can open the Share dialog by clicking
+                                                   the icon or an avatar.
+                                              •    If someone shares a file with you by sending you a link, the shared file
+                                                   doesn't display in Drive or in search results. The file displays in Drive
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                                        Workday Proprietary and Confidential
+                                                                    Workday Drive | Concept: Managing Files and Folders in Drive | 7
+
+
+
+
+               Action                     Notes
+                                                  only if they shared with you using the Share With Individuals area in
+                                                  the Share dialog.
+                                             •    If you change the permission level for the item later, the level of access
+                                                  updates immediately. Example: You originally set the Edit permission
+                                                  level and gave the link to Cara, who is now editing the file. If you
+                                                  change the link sharing permission level to View, Cara's permission
+                                                  changes immediately and she can no longer edit the file.
+                                             •    Individual file sharing settings in the Share with Others area of the
+                                                  Share dialog remain active if you turn off link sharing.
+                                             •    If you use link sharing for an item, and you also share it with individual
+                                                  users or groups, the person gets the highest of the possible permission
+                                                  levels. Example: You share a file with Bibi individually and give her
+                                                  View access. You also use link sharing and you set the permission
+                                                  level to Edit. Bibi has Edit permission for the file. If you later turn off
+                                                  link sharing, Bibi continues to have the View permission that you
+                                                  specified for her individually.
+               Share an item with         You can share an item with groups of users by typing the security group
+               security groups            names in the Share dialog. The ability to use group sharing is a system
+                                          setting for each Drive item type. If you don't see the option, check with your
+                                          administrator to ensure that it's enabled.
+                                          For each item that you want to share, make sure the recipient has permission
+                                          to access that type of item in Workday. Example: If you want to share a
+                                          Worksheets workbook, the person you're sharing with must have access to
+                                          the Workday Worksheets product.
+                                             1. Select an item in Drive, and click Share.
+                                             2. In the Share with Groups area, select a permission level for the item
+                                                in the Permissions drop-down menu.
+                                             3. In the Share with Groups area, type the names of the groups that you
+                                                want to share the item with.
+                                             4. (Optional) If you're the item owner, you can click Advanced to
+                                                select whether or not to let editors share the file, and whether to
+                                                let commenters and viewers copy or print/download the file. These
+                                                options aren't applicable to folders: all users you give folder edit
+                                                access to can add, remove, and change permission for contributors; all
+                                                users you share the folder with can download, copy, and print files in
+                                                the folder.
+                                          When sharing with security groups, consider:
+                                             •    Drive supports sharing with security groups for all Drive item types,
+                                                  including folders.
+                                             •    Unlike sharing with individual users, when you share an item with a
+                                                  group, Workday doesn't send notifications. You might want to notify
+                                                  people that you shared an item with them; for example, you can email
+                                                  them a link.
+                                             •    You can view and manage which groups have access (and the level
+                                                  of access) to a group-shared file in the Who Has Access tab of the
+                                                  Share dialog.
+                                             •    If you gain or lose membership in a group, you automatically gain or
+                                                  lose access to items that someone shared with that group.
+                                             •    If you use link sharing for an item, and you also share an item with a
+                                                  group, the group member gets the highest of the possible permission
+                                                  levels. Example: You share a file with the Managers group, which
+
+
+
+©2026 Workday, Inc. All rights reserved                                                       Workday Proprietary and Confidential
+                                                                     Workday Drive | Concept: Managing Files and Folders in Drive | 8
+
+
+
+
+               Action                     Notes
+                                                  Bibi is a member of, and give the group View access; you also use
+                                                  link sharing and you set the permission level to Edit. Bibi has Edit
+                                                  permission for the file. If you later turn off link sharing, Bibi continues to
+                                                  have the View permission that you specified for the Managers group.
+                                             •    In general, groups that you share files with can see any data in the
+                                                  files, except:
+                                                     •   For discovery boards, row level security applies, and groups see
+                                                         only the data they have access to.
+                                                     •   For workbooks, you can hide content, but if you allow users to
+                                                         copy the workbook, they can unhide the content after copying
+                                                         the workbook.
+               Share an item with         You can share items in Drive with individual users. Sharing with individual
+               individual users           users enables you to set a specific permission level for the person.
+                                          For each item that you want to share, make sure the recipient has permission
+                                          to access that type of item in Workday. Example: If you want to share a
+                                          Worksheets workbook, the person you're sharing with must have access to
+                                          the Workday Worksheets product.
+                                             1. Select a file in Drive, and click Share.
+                                             2. In the Share with Individuals area, select a permission level for the
+                                                item in the Permissions drop-down, then enter the names of the users
+                                                that you want to share the item with.
+                                             3. (Optional) Type a message for the users you're sharing with. The
+                                                message displays in the Workday notification that the users receive
+                                                after you click OK.
+                                             4. (Optional) If you're the item owner, you can click Advanced to
+                                                select whether or not to let editors share the file, and whether to let
+                                                commenters and viewers copy or print/download the file. Media (video
+                                                and packaged content) files have an additional administrator setting
+                                                that determines whether owners can allow viewers and commenters
+                                                to copy or download. If the option to allow copy, download, and print is
+                                                grayed out, this indicates that the administrator disabled the action.
+                                          These special considerations apply for folder sharing:
+                                             •    All users you give folder edit access to can add, remove, and change
+                                                  permission for contributors.
+                                             •    All users you share the folder with can download, copy, and print files
+                                                  in the folder.
+                                          When sharing with individual users, consider:
+                                             •    Drive supports sharing files with individual users for all Drive item
+                                                  types, including folders.
+                                             •    If you use link sharing for an item, and you also share an item with
+                                                  individual users or groups, the person gets the highest of the possible
+                                                  permission levels. Example: You share a file with Bibi individually
+                                                  and give her View access; you also use link sharing and you set the
+                                                  permission level to Edit. Bibi has Edit permission for the file. If you later
+                                                  turn off link sharing, Bibi continues to have the View permission that
+                                                  you specified for her individually.
+                                             •    If you change the permission level for the item later, the level of
+                                                  access updates immediately. Example: You originally gave Can Edit
+                                                  permission to Cara, who is now editing the file. If you change the
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                                         Workday Proprietary and Confidential
+                                                                    Workday Drive | Concept: Managing Files and Folders in Drive | 9
+
+
+
+
+               Action                     Notes
+                                                  permission level to View, Cara's permission changes immediately and
+                                                  she can no longer edit the file.
+                                             •    When you share an item, the user receives a Workday notification and
+                                                  an email (if your administrator enabled email notifications).
+                                             •    In general, users that you share files with can see any data in the files,
+                                                  except:
+                                                     •   For discovery boards, row level security applies, and users see
+                                                         only the data that they have access to.
+                                                     •   For workbooks, you can hide content, but if you let users copy
+                                                         the workbook, they can unhide the content after copying the
+                                                         workbook.
+               Edit an item               For item types that provide an editor, you can double-click the item name to
+                                          open and edit it.
+                                          For videos:
+                                             1. Double-click the file to open the View Media page.
+                                             2. Click Edit Media.
+               Move an item               Select the item and click Move; then navigate to the location where you want
+                                          to put the file.
+               Copy an item               When you copy a file in the Drive user interface, the default destination is the
+                                          location of the original file. You can navigate to a different location from the
+                                          Copy dialog. When you're copying an item from within one of the integrating
+                                          applications, such as copying a workbook from the Worksheets user interface
+                                          or a presentation from Slides, the default destination might vary from what
+                                          you see in Drive.
+               Rename an item             Right-click the item name and select Rename.
+                                          For video files:
+                                             1. Double-click the file to open the View Media page.
+                                             2. Click Edit Media.
+                                             3. Click the pencil (Rename) icon to rename the file.
+                                          The Edit Media button displays for videos (but not packaged content) if these
+                                          conditions exist:
+                                             •    You have the Manage: Media level of access.
+                                             •    You're the owner of the video or the owner gave you edit permission.
+                                          Renaming an item in Drive updates the file name:
+                                             •    In Drive.
+                                             •    When someone opens the item using a shared link or directly in Drive.
+                                          In a Help article, if you attached a Drive file or added a link from a Drive file,
+                                          the file continues to open after being renamed. We recommend that you
+                                          update the value in the Text field to match the renamed file. Example:
+                                             1. In an article, use Insert Link to link to a file in Drive, or use Insert
+                                                Media or File > Select from Drive to attach the Drive file 2022
+                                                Results to an article. In the Text field, type 2022 Results.
+                                             2. Rename the file in Drive to 2023 Results.
+                                             3. Navigate to the article in the Help Article Workspace, select to Edit the
+                                                article, and update the value in the Text field to 2023 Results.
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                                       Workday Proprietary and Confidential
+                                                                   Workday Drive | Concept: Managing Files and Folders in Drive | 10
+
+
+
+
+               Action                     Notes
+               Replace an item            Select the item and click Replace; then navigate to the replacement file.
+                                          The replace action preserves sharing permissions and the link to the file.
+                                          When a user selects a link that previously opened the original file, it opens
+                                          the replacement file instead.
+                                          Drive currently doesn't support these files for replacement:
+                                             •    Discovery boards
+                                             •    Document templates
+                                             •    Media files (ZIP, SCORM, and video/audio files)
+                                             •    Notification templates
+                                             •    Slides presentations
+                                             •    Worksheets workbooks and templates
+                                          As you use the new feature, consider:
+                                             •    Drive doesn't save the original, replaced file after it's replaced.
+                                             •    For file types that Drive automatically converts to Workday files,
+                                                  such as converting XLSX or CSV files to Worksheets workbooks, the
+                                                  conversion does not occur for the new replaced files.
+                                             •    The replacement file type must be the same as the original file type.
+                                             •    You can rename a file during the replace action.
+                                             •    You can't undo the replace action.
+                                             •    In a Help article, if you used Insert Media or File > Select from Drive
+                                                  to attach a Drive file to the article, Drive doesn't replace the attached
+                                                  file with the new file. An attached file is a copy of the original Drive file
+                                                  and isn't associated with the file in the article.
+                                             •    In a Help article, if you used Insert Link to add a link to a Drive file, we
+                                                  recommend that you update the value in the Text field to correspond
+                                                  to the renamed file. Drive doesn't update the Text field with the name
+                                                  of the replaced file.
+               Remove to the Trash        From the Drive Home page, right-click the file or folder and select Remove
+               folder and recover from    to move it to the Trash folder. After you move an item to the trash, no other
+               the trash                  users can access it even if you previously shared it with them.
+                                          To restore an item, from the Drive Home view select the Trash icon. Select
+                                          the row containing the item and then click the Restore icon. Workday places
+                                          restored items in the Drive Home view.
+                                          If you remove an item that someone shared with you, you remove yourself
+                                          from the list of shared users. The item disappears from your file view and it
+                                          doesn't display in the Trash.
+                                          Administrators can permanently delete some types of items from Drive.
+               Transfer ownership         Make sure that you already shared the item with the person you want to
+               of individual files or     transfer ownership to. Then select to Share the item, and select Transfer
+               folders                    Ownership in the permissions drop-down list for that user.
+                                          When you transfer ownership:
+                                             •    Your permission level for the item changes to Can Edit.
+                                             •    The new owner has the ability to remove your access.
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                                        Workday Proprietary and Confidential
+                                             Workday Drive | Reference: Comparison of File Sharing and Folder Sharing Options | 11
+
+
+
+
+               Action                     Notes
+                                               •   If the transferred item is a Worksheets workbook:
+                                                      •   You won't be able to edit any protected ranges.
+                                                      •   Worksheets cancels any existing live data update schedules;
+                                                          the new owner must create a new schedule.
+                                          Only individual users (not groups) can own items in Drive.
+               Transfer ownership of      Only administrators can do this action. See Transfer Ownership of Drive Items
+               several workbooks          to a Different User in the Administrator Guide, if you have the appropriate
+                                          permissions, for details.
+               Customize the              Click the Settings icon to:
+               navigation pane
+                                               •   Assign a default (home page) view for Drive by dragging the item to
+                                                   the top of the list. The new default view displays when you sign in to
+                                                   Workday and navigate to Drive. If you open an item and then return to
+                                                   Drive, Drive shows the last used view.
+                                               •   Reorder the standard filters in the navigation pane by dragging them
+                                                   to the desired position, or hide items by dragging them into the Hidden
+                                                   Menu Items list.
+                                               •   Add one or more folders to the navigation pane for quick access, by
+                                                   clicking the Add Folder link. You can add up to 10 folders in the visible
+                                                   list of filters, and up to 100 folders total, including items in the Hidden
+                                                   Menu Items list.
+               Navigate to a user         Click the link on the:
+               profile from a Drive
+                                               •   Info dialog Owner, Created By, and Last Modified fields.
+               item
+                                               •   Share dialog Who Has Access field.
+                                          The user information displays as regular text when the applicable user is the
+                                          same as the user viewing the item.
+               Collapse or expand the     Click the arrow icon on the right pane divider.
+               right pane
+
+
+
+        Reference: Comparison of File Sharing and Folder
+        Sharing Options
+             When you share a folder, the sharing options available to you are different from file sharing options. This
+             table explains the key differences:
+
+               File Sharing                          Folder Sharing                        Notes
+               Sharing option: Commenters            All users you share the folder        To remove these abilities, open
+               and viewers can download,             with can download, copy, and          the individual file and change
+               copy, and print                       print files in the folder.            the setting.
+               Sharing option: Editors can           All users you give edit access to     In a shared folder, you can't
+               share                                 can add, remove, and change           disable the Editors Can Share
+                                                     permission for contributors. If       setting.
+                                                     you originally create a file in
+                                                     an unshared folder and later
+                                                     you move it to a shared folder,
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                                        Workday Proprietary and Confidential
+                                                            Workday Drive | Reference: File Actions in Drive Based on File Type | 12
+
+
+
+
+               File Sharing                        Folder Sharing                      Notes
+                                                   the Editors Can Share option
+                                                   becomes enabled.
+               Link sharing                        Not available for folders.          Link sharing is also not available
+                                                                                       for discovery boards.
+
+
+
+        Reference: File Actions in Drive Based on File Type
+             In general, Drive supports these file types:
+                •   BMP
+                •   CSV
+                •   DOC
+                •   DOCX
+                •   DWXF (Workday Docs templates)
+                •   GIF
+                •   HTM
+                •   HTML
+                •   JPEG
+                •   JPG
+                •   JWF
+                •   LPXF (Slides presentations)
+                •   NDXF (Notification Designer templates)
+                •   PDF
+                •   PNG
+                •   PPT
+                •   PPTX
+                •   SVG
+                •   TIF
+                •   TIFF
+                •   TSV
+                •   WXF (Worksheets workbook files)
+                •   XLS
+                •   XLSM
+                •   XLSX
+                •   XLTM
+                •   XLTX
+             This list of file types doesn't apply to discovery boards, or to media files (videos and packaged content).
+             Discovery boards are supported automatically. Workday enables or disables media file usage based on the
+             status of the Workday Media Cloud Terms and Conditions order form.
+             This table summarizes the primary actions that you can do with files in Drive on a web browser, based on
+             the file type.
+             Notes:
+                •   The actions available to you vary depending on your permission level for the file type, whether the
+                    action is enabled, and whether the associated application is available on the system.
+                •   Viewing and editing options might be limited if you're using the Workday mobile app.
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                                    Workday Proprietary and Confidential
+                                                            Workday Drive | Reference: File Actions in Drive Based on File Type | 13
+
+
+
+                •   Actions available for users with Edit, Comment, or View access depend on the settings in the
+                    Advanced area of theShare dialog.
+
+               File Type                          Actions             Notes
+               Worksheets workbooks                  •   Create   See the Worksheets documentation.
+                                                     •   Copy
+                                                     •   Download
+                                                     •   Edit
+                                                     •   Remove
+                                                         (to
+                                                         Trash)
+                                                     •   Rename
+                                                     •   Share
+                                                     •   View
+               Slides presentations                  •   Create   See the Slides documentation.
+                                                     •   Copy
+                                                     •   Download
+                                                     •   Edit
+                                                     •   Remove
+                                                         (to
+                                                         Trash)
+                                                     •   Rename
+                                                     •   Share
+                                                     •   View
+               Discovery boards                      •   Create       See the Discovery Boards documentation.
+                                                     •   Copy
+                                                     •   Edit
+                                                     •   Remove
+                                                         (to
+                                                         Trash)
+                                                     •   Rename
+                                                     •   Share
+                                                     •   View
+               Notification templates                •   Create       See the Notification Designer documentation.
+                                                     •   Copy
+                                                     •   Edit
+                                                     •   Remove
+                                                         (to
+                                                         Trash)
+                                                     •   Rename
+                                                     •   Share
+                                                     •   View
+               Workday Docs templates                •   Create       See the Workday Docs documentation.
+                                                     •   Copy
+                                                     •   Edit
+                                                     •   Remove
+                                                         (to
+                                                         Trash)
+                                                     •   Rename
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                                    Workday Proprietary and Confidential
+                                                          Workday Drive | Reference: File Actions in Drive Based on File Type | 14
+
+
+
+
+               File Type                        Actions             Notes
+                                                   •   Share
+                                                   •   View
+               Video/media files                   •   Copy     To rename a video file:
+                                                   •   Download     1. Double-click the file to open the View
+                                                   •   Edit            Media page.
+                                                   •   Remove       2. Click Edit Media.
+                                                       (to          3. Click the pencil (Rename) icon to rename
+                                                       Trash)          the file.
+                                                   •   Rename
+                                                   •   Share    Video files have an additional administrator setting
+                                                                that determines whether file owners can allow
+                                                   •   Upload
+                                                                viewers and commenters to copy or download.
+                                                   •   View     If you don't see a download or copy action, this
+                                                                    indicates that the administrator disabled the
+                                                                    action.
+                                                                    When you copy a media file containing closed
+                                                                    captions, Drive copies only the video portion of
+                                                                    the media. You need to copy the closed captions
+                                                                    separately.
+               PDF files                           •   Copy
+                                                   •   Download
+                                                   •   Move
+                                                   •   Remove
+                                                       (to
+                                                       Trash)
+                                                   •   Rename
+                                                   •   Replace
+                                                   •   Share
+                                                   •   Upload
+                                                   •   View
+               Microsoft file types: DOC and       •   Copy     Drive doesn't support previewing password-
+               DOCX                                •   Download protected files.
+                                                   •   Remove
+                                                       (to
+                                                       Trash)
+                                                   •   Rename
+                                                   •   Replace
+                                                   •   Share
+                                                   •   Upload
+                                                   •   View
+               Microsoft® file types: XLS and      •   Copy     When you upload this type of file, Drive uploads
+               XLSX                                •   Download the original file and automatically creates a
+                                                   •   Move     workbook from the file.
+                                                   •   Remove To view these files, you must download them;
+                                                       (to      Drive doesn't include a file viewer.
+                                                       Trash)
+                                                                Drive doesn't support converting an Excel file to a
+                                                   •   Rename
+                                                                workbook if it requires a password to open.
+                                                   •   Replace
+                                                   •   Share
+
+
+
+©2026 Workday, Inc. All rights reserved                                                   Workday Proprietary and Confidential
+                                                         Workday Drive | Reference: File Actions in Drive Based on File Type | 15
+
+
+
+
+               File Type                       Actions             Notes
+                                                  •   Upload
+               Microsoft file types: XLSM         •   Copy     To view these files, you must download them;
+                                                  •   Download Drive doesn't include a file viewer.
+                                                  •   Remove
+                                                      (to
+                                                      Trash)
+                                                  •   Rename
+                                                  •   Replace
+                                                  •   Share
+                                                  •   Upload
+               Microsoft file types: PPT and      •   Copy     To view these files, you must download them;
+               PPTX                               •   Download Drive doesn't include a file viewer.
+                                                  •   Remove
+                                                      (to
+                                                      Trash)
+                                                  •   Rename
+                                                  •   Replace
+                                                  •   Share
+                                                  •   Upload
+               Delimited file type: CSV           •   Copy     When you upload these files, Drive uploads the
+                                                  •   Download original file and automatically creates a workbook
+                                                  •   Remove from the file.
+                                                      (to      To view these files, you must download them;
+                                                      Trash)   Drive doesn't include a file viewer.
+                                                  •   Rename
+                                                  •   Replace
+                                                  •   Share
+                                                  •   Upload
+               HTML file type: HTML               •   Copy     When you upload these files, Drive uploads the
+                                                  •   Download original file and automatically creates a workbook
+                                                  •   Move     from the tables in the file. If the file doesn't contain
+                                                  •   Remove tables, Drive doesn't create a workbook.
+                                                      (to      To view these files, you must download them;
+                                                      Trash)   Drive doesn't include a file viewer.
+                                                  •   Rename
+                                                  •   Replace
+                                                  •   Share
+                                                  •   Upload
+               Image file types: GIF, JPG,        •   Copy
+               JPEG, PNG                          •   Download
+                                                  •   Move
+                                                  •   Remove
+                                                      (to
+                                                      Trash)
+                                                  •   Rename
+                                                  •   Replace
+                                                  •   Share
+                                                  •   Upload
+
+
+
+©2026 Workday, Inc. All rights reserved                                                 Workday Proprietary and Confidential
+                                                         Workday Drive | Reference: File Actions in Drive Based on Permissions | 16
+
+
+
+
+               File Type                          Actions            Notes
+                                                     •    View
+               Image file types: BMP, SVG,           •    Copy     To view these files, you must download them;
+               TIF, and TIFF                         •    Download Drive doesn't include a file viewer.
+                                                     •    Move
+                                                     •    Remove
+                                                          (to
+                                                          Trash)
+                                                     •    Rename
+                                                     •    Replace
+                                                     •    Share
+                                                     •    Upload
+               ZIP files (SCORM/AICC files           •    Copy     You can upload SCORM or AICC packaged
+               only)                                 •    Download content in ZIP files. (Workday Learning uses these
+                                                     •    Move     files.) If the ZIP file isn't a Learning package (a
+                                                     •    Remove valid SCORM or AICC package), the upload fails.
+                                                          (to      You can upload packaged content (ZIP) files only
+                                                          Trash)   if Workday Media Cloud is enabled on the system.
+                                                     •    Rename
+                                                                   Packaged content files have an additional
+                                                     •    Share    administrator setting that determines whether file
+                                                     •    Upload   owners can allow viewers and commenters to
+                                                                   copy or download. If you don't see a download or
+                                                                   copy action, this indicates that the administrator
+                                                                   disabled the action.
+
+
+
+        Reference: File Actions in Drive Based on Permissions
+             This table summarizes the primary actions that you can do with files in Drive on a web browser, based on
+             the user's permission level. You specify permission levels when you share a file.
+
+               Action                         Can          Can     Can          Owner     Notes
+                                              View         Comment Edit
+               View file                      X            X         X          X
+               View file information          X            X         X          X
+               Search for a file or folder    X            X         X          X         Start typing the word or
+                                                                                          phrase that you want to
+                                                                                          find. You need to type at
+                                                                                          least 2 characters. Drive
+                                                                                          searches all folders that you
+                                                                                          have access to. Files that
+                                                                                          someone shared with you
+                                                                                          using a link don't display in
+                                                                                          search results.
+               Copy file                      X            X         X          X         You can select a destination
+                                                                                          for the copied file. If you
+                                                                                          don't:
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                                   Workday Proprietary and Confidential
+                                                     Workday Drive | Reference: File Actions in Drive Based on Permissions | 17
+
+
+
+
+               Action                         Can      Can     Can          Owner     Notes
+                                              View     Comment Edit
+                                                                                         •    If the file is in a
+                                                                                              shared folder, the
+                                                                                              copy displays in the
+                                                                                              same location as the
+                                                                                              original.
+                                                                                         •    If you're copying an
+                                                                                              individual file that's not
+                                                                                              in a shared folder, the
+                                                                                              copy displays in your
+                                                                                              Drive home view.
+                                                                                      Applies for the Can View and
+                                                                                      Can Comment permission
+                                                                                      only if the file owner enabled
+                                                                                      the Copy option when
+                                                                                      sharing the file.
+                                                                                      Not applicable to discovery
+                                                                                      boards.
+               Download file (if enabled by   X        X         X          X         Applies for the Can View and
+               administrator)                                                         Can Comment permission
+                                                                                      only if the file owner enabled
+                                                                                      the Download/Print option
+                                                                                      when sharing the file.
+                                                                                      Not applicable to discovery
+                                                                                      boards.
+               Print Worksheets workbooks     X        X         X          X         Applies for the Can View and
+                                                                                      Can Comment permission
+                                                                                      only if the file owner enabled
+                                                                                      the Download/Print option
+                                                                                      when sharing the file.
+               View and add comments in                X         X          X
+               Worksheets workbook
+               View list of users that you             X         X          X         If a user's avatar changes
+               shared a file with                                                     in Workday, a delay of up to
+                                                                                      8 hours might occur before
+                                                                                      you see the avatar update in
+                                                                                      Drive.
+               Remove yourself from           X        X         X
+               shared file access
+               Add file to folder                                X          X         Applies if you have Edit
+                                                                                      permission for the folder.
+               Share file with specific                          X          X         Applies for the Can Edit
+               individuals                                                            permission only if the file
+                                                                                      owner enabled the Share
+               Share file with groups (if
+                                                                                      option when sharing the file.
+               enabled by administrator)
+               Share file using a link (if
+               enabled by administrator)
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                               Workday Proprietary and Confidential
+                                                      Workday Drive | Reference: Folder Actions in Drive Based on Permissions | 18
+
+
+
+
+               Action                         Can          Can     Can         Owner       Notes
+                                              View         Comment Edit
+               Change share permissions                              X         X           Applies for the Can Edit
+                                                                                           permission only if the file
+                                                                                           owner enabled the Share
+                                                                                           option when sharing the file.
+               Edit file content                                     X         X
+               Rename file                                           X         X
+               Move file                                             X         X
+               Replace file                                          X         X
+               Transfer ownership of                                           X           You must share the item
+               individual items                                                            first, before you can transfer
+                                                                                           ownership to that person.
+                                                                                           Some products that integrate
+                                                                                           with Drive don't allow
+                                                                                           ownership transfers.
+               Change owner settings for                                       X
+               sharing and copying
+               Move to trash and restore                                       X
+               from trash
+
+
+
+        Reference: Folder Actions in Drive Based on Permissions
+             This table summarizes the actions available for folders based on the user permission level.
+             You specify permission levels when you share a folder.
+
+               Action                  Can        Can     Can Edit         Owner       Notes
+                                       View       Comment
+               View folder content     X          X            X           X
+               View folder             X          X            X           X
+               information
+               Comment on                         X            X           X           To change a user's permission
+               workbooks in a                                                          setting for a file, update the
+               shared folder                                                           setting in the individual file.
+               Copy shared file in     X          X            X           X           If the file is in a shared folder,
+               shared folder                                                           by default the copy displays in
+                                                                                       the same location in the folder
+                                                                                       hierarchy as the file you're
+                                                                                       copying. If you're sharing an
+                                                                                       individual file that's not in a
+                                                                                       shared folder, by default the
+                                                                                       copy displays in your Drive
+                                                                                       Home view.
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                                    Workday Proprietary and Confidential
+                                                   Workday Drive | Reference: Folder Actions in Drive Based on Permissions | 19
+
+
+
+
+               Action                   Can    Can     Can Edit         Owner      Notes
+                                        View   Comment
+               View list of users       X      X            X           X
+               that you shared the
+               folder with
+               Remove (self) from       X      X            X                      You can remove your access
+               shared folder access                                                only at the level where someone
+                                                                                   gave it to you - the root access -
+                                                                                   not at an inherited access level.
+               Create subfolder in                          X           X
+               a shared folder
+               Create or upload                             X           X          Shares all added items with all
+               files in a shared                                                   users who have view or edit
+               folder                                                              permission for the folder.
+               Share folder with                            X           X          Link sharing isn't available for
+               specific individuals                                                folders.
+               Share folder with
+               groups (if enabled
+               by administrator)
+               Unshare with                                 X           X          If the file that you unshare is
+               contributors                                                        in a folder, after you unshare
+                                                                                   the file it regains any access
+                                                                                   permissions that it inherits from
+                                                                                   the folder.
+               Change a                                     X           X
+               contributor's
+               permission setting
+               Share subfolder in a                         X           X
+               shared folder
+               Reshare folder                               X           X
+               Give folder access                           X           X
+               to users or groups
+               Change permission                            X           X
+               level of contributors
+               Unshare with a user                          X           X          Removes all access and
+               or group                                                            permission.
+               Rename folder                                X           X
+               Move file or folder to                       X           X          The ability to do this action
+               a different folder                                                  depends on:
+                                                                                      •    The user's permission at
+                                                                                           the original location.
+                                                                                      •    The user's permission at
+                                                                                           the destination.
+                                                                                      •    The location in the
+                                                                                           hierarchy of the item
+                                                                                           you're moving.
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                                Workday Proprietary and Confidential
+                                                         Workday Drive | Reference: Mobile Features and Usability Notes for Drive | 20
+
+
+
+
+               Action                     Can          Can     Can Edit       Owner      Notes
+                                          View         Comment
+                                                                                         The item inherits the destination
+                                                                                         folder permissions by
+                                                                                         appending them to the existing
+                                                                                         permissions.
+               Rename folder                                       X          X
+               Transfer ownership                                             X          Share the folder first, then you
+               of individual folder                                                      can transfer ownership to that
+                                                                                         person. Some products that
+                                                                                         integrate with Drive don't allow
+                                                                                         ownership transfers.
+               Transfer ownership                                                        Administrator only
+               of up to 1,000
+               items, which can be
+               contained in folders
+               Change owner                                                   X
+               setting for advanced
+               sharing options
+               Change owner                                                   X          Owners can change this setting
+               setting for editor                                                        for shared files that aren't in
+               sharing                                                                   shared folders.
+               Remove folder to                                               X          Removing a folder removes any
+               the trash                                                                 sharing permissions.
+               Restore folder or file                                         X          Restoring a folder doesn't
+               from the trash                                                            restore sharing settings.
+               Upload folders (not                                                       Drive doesn't support uploading
+               supported)                                                                folders or folder hierarchies,
+                                                                                         such as from Cyberduck.
+
+
+
+        Reference: Mobile Features and Usability Notes for Drive
+             You can access Drive from the Drive worklet on the Workday mobile app.
+             This table summarizes differences in functionality between the Drive web application and the mobile
+             applications.
+
+               Action                   Notes
+               View files               iOS:
+                                           •    You can view these file types in the Drive app: PDF, DOC, DOCX, JPEG,
+                                                JPEG2000, TIFF, PICT, GIF, PNG, BMP, ICO, QuickTime®, Apple® ICNS,
+                                                video files, and packaged content.
+                                           •    You need a third-party app to view these file types: XLS and XLSX.
+                                        Android:
+                                           •    You can view these file types in the Drive app: PDF, JPG, JPEG, PNG, GIF,
+                                                TIFF, BMP, and video files.
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                                      Workday Proprietary and Confidential
+                                                       Workday Drive | Reference: Mobile Features and Usability Notes for Drive | 21
+
+
+
+
+               Action              Notes
+                                          •   You need a third-party app to view these file types: DOC, DOCX, XLS, and
+                                              XLSX.
+               Convert to          From the Actions menu to the right of the filename, go to the Action sheet to
+               workbook            convert a file to a workbook.
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                                    Workday Proprietary and Confidential
+

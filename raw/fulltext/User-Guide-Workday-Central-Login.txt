@@ -1,0 +1,555 @@
+          Workday Central
+           Login (WCL)
+                                   Product Summary
+
+
+                                    May 28, 2026
+
+
+
+
+This content is not part of the Workday Administrator Guide and is subject to further change.
+                                                                                                         | Contents | ii
+
+
+
+
+        Contents
+
+        Create a Workday Central Login (WCL) Account............................................... 3
+
+        Concept: Workday Central Login (WCL).............................................................4
+
+        FAQ: Workday Central Login (WCL) Security Settings.......................................5
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                        Workday Proprietary and Confidential
+                                                                               | Create a Workday Central Login (WCL) Account | 3
+
+
+
+
+        Create a Workday Central Login (WCL) Account
+             Prerequisites
+             Before creating a WCL account, download an authenticator app from the Apple or Google app stores. You
+             can also use a web browser authenticator app. Frequently-used authenticators include:
+                •    Authy
+                •    Duo Mobile
+                •    Google Authenticator
+                •    LastPass Authenticator
+                •    Microsoft Authenticator
+             Frequently-used web browser authenticator apps include:
+                •    Authenticator is a free web browser extension authenticator.
+                •    1Password is a subscription-based application that can provide a web browser extension
+                     authenticator.
+
+             Context
+             Workday Central Login enables you to access the Workday suite of products and applications using a
+             single identity. To create an account, you need to verify your email, set up a strong password, and pair
+             your authenticator app.
+
+             Steps
+                1. Open your email invitation to create a WCL account.
+                2. If you haven’t created an account, click Get Started.
+                3. Click Send a Verification Code to send a 6-digit one-time password to your email address. This
+                   email will be the username you use to log into WCL.
+                4. Once you’ve verified your email address, enter your name, create a new password, and click Create
+                   Account.
+                5. On the Set Up Authentications Methods page, click Set Up to configure your preferred form of
+                   authentication.
+                       a) To set up SMS authentication, enter your phone number on the Add a Mobile Number page
+                          and click Add your Mobile Number. Once you receive a 6-digit verification code on your
+                          mobile number, enter it on the Let's Verify Your Mobile Number page.
+                       b) To set up an authenticator app, scan the QR code using your authenticator app and enter a 6-
+                          digit code from your app. Click Connect Authenticator App.
+
+             Next Steps
+             Once you create an account, you can access Manage WCL Settings from your home page to change
+             your personal information, language, account preferences, and security settings.
+             Related Information
+             Reference
+             FAQ: Workday Central Login (WCL) Security Settings
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                                   Workday Proprietary and Confidential
+                                                                                      | Concept: Workday Central Login (WCL) | 4
+
+
+
+
+        Concept: Workday Central Login (WCL)
+             Workday Central Login (WCL) is a secure authentication platform that enables Extended Enterprise
+             users to access the Workday suite of products and applications, using a single identity. This table
+             summarizes the terms used in WCL and how they relate.
+
+               Term                                                Description
+               Authenticator Apps                                  An authenticator app generates one-time codes
+                                                                   that verify your identity and enable you to sign into
+                                                                   WCL. Passcodes are only valid for 30 seconds.
+                                                                   They provide the second part of what's called
+                                                                   Multifactor Authentication (MFA).
+                                                                   Common third-party authenticator apps include:
+                                                                       •   Google Authenticator
+                                                                       •   Duo Mobile
+                                                                       •   LastPass Authenticator
+                                                                       •   Authy
+                                                                       •   Microsoft Authenticator
+                                                                   If you don’t have a mobile device, you can use a
+                                                                   browser-based option, such as 1Password. Using
+                                                                   this option, you can scan a QR code displayed in
+                                                                   your browser.
+               Email Alias                                         You can add an optional email address (email
+                                                                   alias) to your WCL account to sign in, as well
+                                                                   as receive security and password change
+                                                                   notifications.
+               Multifactor Authentication (MFA)                    Multifactor authentication (MFA) is a method of
+                                                                   confirming your identity with more than 1 type
+                                                                   of verification. In Workday Central Login, you’ll
+                                                                   use your password, username, and a one-time
+                                                                   passcode generated by your authenticator app
+                                                                   as forms of verification. The time-based one-time
+                                                                   password is only available for a limited time, This
+                                                                   authentication method prevents phishing and
+                                                                   social engineering attacks.
+               Time-Based One-Time Password (TOTP)                 When you reset your password for WCL, you'll
+                                                                   need to enter a 6 digit, time-based one-time
+                                                                   password that is sent to your mobile phone or
+                                                                   email address. These passwords only last for 5
+                                                                   minutes.
+               Trusted Browser                                     When you sign in, WCL will prompt you to always
+                                                                   trust this browser. Mark a browser as trusted
+                                                                   only for a computer you regularly log into. Marking
+                                                                   a browser as trusted helps prevent fraudulent
+                                                                   attempts to access your WCL account from
+                                                                   untrusted browsers.
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                                   Workday Proprietary and Confidential
+                                                                     | FAQ: Workday Central Login (WCL) Security Settings | 5
+
+
+
+
+        FAQ: Workday Central Login (WCL) Security Settings
+
+              How do I keep my account safe?                     •   Create a strong password with at least:
+                                                                         • 8 characters.
+                                                                         • 5 or more unique characters.
+                                                                         • 1 uppercase, lowercase, numeric, and
+                                                                           special character.
+                                                                 •   Avoid creating passwords that:
+                                                                         • Contain spaces.
+                                                                         • Use common words, abbreviations, or
+                                                                           acronyms.
+                                                                        • Are compromised or previously used.
+                                                                 •   Monitor any suspicious account activity by
+                                                                     checking your email for security notifications
+                                                                     or accessing Manage Your Account >
+                                                                     Security Settings > Show logged in
+                                                                     sessions.
+                                                                 •   Maintain multiple methods of account or
+                                                                     password recovery.
+                                                              If you think your password is compromised, reset it
+                                                              as soon as possible.
+
+              How do I set up different methods of password      1. On your profile page in Workday Central
+              recovery?                                             Login, select Manage Your Account.
+                                                                 2. From Personal Info, select Contact
+                                                                    Information.
+                                                                 3. To add a mobile number for password
+                                                                    recovery, select Add Mobile Number.
+                                                                 4. To substitute your current primary email with
+                                                                    another email to verify and recover your
+                                                                    account, click Add Email Address.
+                                                              Workday recommends activating both methods of
+                                                              recovery, in case you lose access to either your
+                                                              phone or email.
+              How do I reset my password using email?            1. From the sign-in page, enter your email
+                                                                    address and click Forgot Your Password?
+                                                                 2. Click Reset Your Password.
+                                                                 3. Enter the 6-digit code from your authenticator
+                                                                    app.
+                                                                 4. Enter the 6-digit password sent to your email
+                                                                    address.
+
+              How do I reset my password using my mobile      The Try With SMS password reset option is only
+              phone?                                          available if you added and verified your phone
+                                                              number in the Contact Information section of your
+                                                              WCL account. To reset your password using SMS:
+                                                                 1. From the sign-in page, enter your email
+                                                                    address and click Forgot Your Password?
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                              Workday Proprietary and Confidential
+                                                                | FAQ: Workday Central Login (WCL) Security Settings | 6
+
+
+
+                                                              2. Click Reset Your Password.
+                                                              3. Enter the 6-digit code from your authenticator
+                                                                 app.
+                                                              4. Click Try With SMS and enter the 6-digit
+                                                                 code sent to your mobile phone.
+                                                           Note: Currently, WCL only supports North
+                                                           American mobile phone numbers.
+
+              What if I don't have a mobile device?        If you don’t have a mobile device, you can use
+                                                           a browser-based option, like 1Password, for
+                                                           multifactor authentication. Browser-based options
+                                                           can scan QR codes in WCL.
+              What if I don't have an authenticator app?   If you don't have an authenticator app, you can
+                                                           set up a phone number to use for multi-factor
+                                                           authentication in the onboarding process or in
+                                                           the settings of existing accounts. See Create a
+                                                           Workday Central Login (WCL) Account for more
+                                                           information on setting up SMS for authentication.
+                                                           WCL supports these countries and phone codes for
+                                                           SMS authentication:
+
+                                                               •   United     •     Uruguay       •   Gambia
+                                                                   States           (598)             (220)
+                                                                   of         •     Afghanistan   •   Kiribati
+                                                                   America          (93)              (686)
+                                                                   (1)        •     Armenia       •   Marshall
+                                                               •   Canada           (374)             Islands
+                                                                   (1)        •     Azerbaijan        (692)
+                                                               •   Algeria          (994)         •   Micronesia,
+                                                                   (213)      •     Bahamas           Federated
+                                                               •   Argentina        (1)               States
+                                                                   (54)       •     Bangladesh        of (691)
+                                                               •   Australia        (880)         •   Monaco
+                                                                   (61)       •     Barbados          (377)
+                                                               •   Austria          (1)           •   Myanmar
+                                                                   (43)       •     Belarus           (95)
+                                                               •   South            (375)         •   Saint
+                                                                   Africa     •     Bolivia           Vincent
+                                                                   (27)             (591)             and the
+                                                               •   Italy      •     Botswana          Grenadines
+                                                                   (39)             (267)             (1)
+                                                               •   Japan      •     Burundi       •   Samoa
+                                                                   (81)             (257)             (685)
+                                                               •   Korea,     •     Cambodia      •   San
+                                                                   Republic         (855)             Marino
+                                                                   of (82)                            (378)
+                                                                              •     Chad
+                                                               •   Lebanon          (235)         •   Sao
+                                                                   (961)                              Tome
+                                                                              •     Congo
+                                                               •   Luxembourg                         and
+                                                                                    (242)
+                                                                   (352)                              Principe
+                                                                              •     Congo,            (239)
+                                                               •   Morocco          Democratic
+                                                                   (212)                          •   Seychelles
+                                                                                    Republic
+                                                                                                      (248)
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                          Workday Proprietary and Confidential
+                                          | FAQ: Workday Central Login (WCL) Security Settings | 7
+
+
+
+                                          •   Mexico            of the       •   Solomon
+                                              (52)              (243)            Islands
+                                          •   Malaysia      •   Cyprus           (677)
+                                              (60)              (357)        •   Suriname
+                                          •   Netherlands   •   Ethiopia         (597)
+                                              (31)              (251)        •   Timor-
+                                          •   New           •   Georgia          Leste
+                                              Zealand           (995)            (670)
+                                              (64)          •   Ghana        •   Tonga
+                                          •   Philippines       (233)            (676)
+                                              (63)          •   Guyana       •   Tuvalu
+                                          •   Poland            (592)            (688)
+                                              (48)          •   Haiti        •   Vanuatu
+                                          •   Venezuela         (509)            (678)
+                                              (58)          •   Iran         •   Macao
+                                          •   Taiwan            (98)             (853)
+                                              (886)         •   Iraq         •   Guernsey
+                                          •   Sweden            (964)            (44)
+                                              (46)          •   Kyrgyzstan   •   Cuba
+                                          •   Singapore         (996)            (53)
+                                              (65)          •   Laos         •   Anguilla
+                                          •   Saudi             (856)            (1)
+                                              Arabia        •   Libya        •   Aruba
+                                              (966)             (218)            (297)
+                                          •   Kazakhstan    •   North        •   British
+                                              (7)               Macedonia        Virgin
+                                          •   Qatar             (389)            Islands
+                                              (974)         •   Madagascar       (1)
+                                          •   Portugal          (261)        •   Cayman
+                                              (351)         •   Malawi           Islands
+                                          •   Korea,            (265)            (1)
+                                              Democratic    •   Mali         •   French
+                                              People's          (223)            Guiana
+                                              Republic      •   Mauritania       (594)
+                                              of (850)          (222)        •   Guam
+                                          •   Israel        •   Moldova          (1)
+                                              (972)             (373)        •   Jersey
+                                          •   Ireland       •   Mongolia         (44)
+                                              (353)             (976)        •   Curaçao
+                                          •   India         •   Namibia          (599)
+                                              (91)              (264)        •   Turks
+                                          •   Hungary       •   Nigeria          and
+                                              (36)              (234)            Caicos
+                                          •   Hong                               Islands
+                                                            •   Papua
+                                              Kong                               (1)
+                                                                New
+                                              (852)             Guinea       •   Western
+                                          •   Greece            (675)            Sahara
+                                              (30)                               (212)
+                                                            •   Paraguay
+                                          •   United            (595)        •   New
+                                              Kingdom                            Caledonia
+                                                            •   Rwanda
+                                              (44)                               (687)
+                                                                (250)
+                                          •   France                         •   Reunion
+                                                            •   Senegal
+                                              (33)                               (262)
+                                                                (221)
+
+
+
+
+©2026 Workday, Inc. All rights reserved                     Workday Proprietary and Confidential
+                                          | FAQ: Workday Central Login (WCL) Security Settings | 8
+
+
+
+                                          •   Finland       •   Slovenia     •   Guadeloupe
+                                              (358)             (386)            (590)
+                                          •   Spain         •   Sri          •   Martinique
+                                              (34)              Lanka            (596)
+                                          •   Egypt             (94)         •   State of
+                                              (20)          •   Sudan            Palestine
+                                          •   Denmark           (249)            (970)
+                                              (45)          •   Tajikistan   •   French
+                                          •   Germany           (992)            Polynesia
+                                              (49)          •   Tanzania         (689)
+                                          •   Costa             (255)        •   South
+                                              Rica          •   Trinidad         Sudan
+                                              (506)             and              (211)
+                                          •   China             Tobago       •   Sint
+                                              (86)              (1)              Maarten
+                                          •   Chile         •   Tunisia          (1)
+                                              (56)              (216)        •   Isle of
+                                          •   Switzerland •     Turkmenistan     Man
+                                              (41)              (993)            (44)
+                                          •   Brazil        •   Uganda       •   Kosovo
+                                              (55)              (256)            (386)
+                                          •   Belgium       •   Uzbekistan •     Kosovo
+                                              (32)              (998)            (381)
+                                          •   United        •   Vietnam      •   Kosovo
+                                              Arab              (84)             (377)
+                                              Emirates      •   Zambia       •   Gibraltar
+                                              (971)             (260)            (350)
+                                          •   Angola        •   Zimbabwe     •   Northern
+                                              (244)             (263)            Mariana
+                                          •   Belize        •   Russian          Islands
+                                              (501)             Federation       (1)
+                                          •   Bermuda           (7)          •   U. S.
+                                              (1)           •   Greenland        Virgin
+                                          •   Colombia          (299)            Islands
+                                              (57)          •   Brunei           (1)
+                                          •   Côte              (673)        •   American
+                                              d'Ivoire      •   Niger            Samoa
+                                              (225)             (227)            (1)
+                                          •   Czechia       •   Cameroon    •    Falkland
+                                              (420)             (237)            Islands
+                                                                                 (500)
+                                          •   Ecuador       •   Guinea
+                                              (593)             (224)       •    Holy
+                                                                                 See
+                                          •   Estonia       •   Liberia
+                                                                                 (39)
+                                              (372)             (231)
+                                                                            •    British
+                                          •   Indonesia     •   Sierra
+                                                                                 Indian
+                                              (62)              Leone
+                                                                                 Ocean
+                                          •   Jamaica           (232)
+                                                                                 Territory
+                                              (1)           •   Bosnia           (246)
+                                          •   Latvia            and
+                                                                            •    Faroe
+                                              (371)             Herzegovina
+                                                                                 Islands
+                                          •   Liechtenstein     (387)
+                                                                                 (298)
+                                              (423)         •   Montenegro
+                                                                            •    United
+                                          •   Lithuania         (382)
+                                                                                 States
+                                              (370)
+
+
+©2026 Workday, Inc. All rights reserved                     Workday Proprietary and Confidential
+                                          | FAQ: Workday Central Login (WCL) Security Settings | 9
+
+
+
+                                          •   Malta      •    Lesotho         Minor
+                                              (356)           (266)           Outlying
+                                          •   Mozambique •    Oman            Islands
+                                              (258)           (968)           (1)
+                                          •   Norway     •    Yemen       •   Cook
+                                              (47)            (967)           Islands
+                                          •   Pakistan   •    Eswatini        (682)
+                                              (92)            (268)       •   Montserrat
+                                          •   Puerto     •    Comoros         (1)
+                                              Rico (1)        (269)       •   Wallis
+                                          •   Romania    •    Dominica        and
+                                              (40)            (1)             Futuna
+                                          •   Slovakia   •    Fiji            (681)
+                                              (421)           (679)       •   Svalbard
+                                          •   Türkiye    •    Grenada         and
+                                              (90)            (1)             Jan
+                                                                              Mayen
+                                          •   Dominican  •    Maldives
+                                                                              (47)
+                                              Republic        (960)
+                                              (503)                       •   Pitcairn
+                                                         •    Nauru
+                                                                              Islands
+                                          •   El              (674)
+                                                                              (64)
+                                              Salvador   •    Palau
+                                              (503)                       •   Bonaire,
+                                                              (680)
+                                                                              Sint
+                                          •   Guatemala •     Saint           Eustatius,
+                                              (502)           Kitts           and
+                                          •   Honduras        and             Saba
+                                              (504)           Nevis           (599)
+                                          •   Nicaragua       (1)
+                                                                          •   Christmas
+                                              (505)      •    Saint           Island
+                                          •   Panama          Lucia           (61)
+                                              (507)           (1)
+                                                                          •   Åland
+                                          •   Peru       •    Benin           Islands
+                                              (51)            (229)           (358)
+                                          •   Thailand   •    Burkina     •   Niue
+                                              (66)            Faso            (683)
+                                          •   Ukraine         (226)
+                                                                          •   Cocos
+                                              (380)      •    Central         Islands
+                                          •   Albania         African         (61)
+                                              (355)           Republic
+                                                                          •   Mayotte
+                                          •   Bulgaria        (236)
+                                                                              (262)
+                                              (359)      •    Djibouti
+                                                                          •   Saint
+                                          •   Croatia         (253)
+                                                                              Pierre
+                                              (385)      •    Eritrea         and
+                                          •   Jordan          (291)           Miquelon
+                                              (962)      •    Gabon           (508)
+                                          •   Kenya           (241)       •   Tokelau
+                                              (254)       •   Guinea-         (690)
+                                          •   Kuwait          Bissau      •   Norfolk
+                                              (965)           (245)           Island
+                                          •   Mauritius   •   Somalia         (672)
+                                              (230)           (252)       •   Saint
+                                          •   Nepal       •   Antigua         Barthelemy
+                                              (977)           and             (590)
+                                                              Barbuda
+                                                              (1)
+
+
+
+©2026 Workday, Inc. All rights reserved                   Workday Proprietary and Confidential
+                                                                      | FAQ: Workday Central Login (WCL) Security Settings | 10
+
+
+
+                                                                       •   Serbia        •   Togo          •   Saint
+                                                                           (381)             (228)             Helena,
+                                                                       •   Syria         •   Andorra           Ascension
+                                                                           (963)             (376)             and
+                                                                       •   Iceland       •   Bhutan            Tristan
+                                                                           (354)             (975)             da
+                                                                       •   Bahrain       •   Cabo              Cunha
+                                                                           (973)             Verde             (247)
+                                                                                             (238)         •   Saint
+                                                                                         •   Equatorial        Helena,
+                                                                                             Guinea            Ascension
+                                                                                             (240)             and
+                                                                                                               Tristan
+                                                                                                               da
+                                                                                                               Cunha
+                                                                                                               (290)
+                                                                                                           •   Saint
+                                                                                                               Martin
+                                                                                                               (590)
+                                                                                                           •   Kosovo
+                                                                                                               (383)
+
+              If I get a new phone, do I need to reset my         Yes. To reset your authenticator app and pair it with
+              authenticator app?                                  a new device:
+                                                                     1. When WCL prompts you to enter a 6-digit
+                                                                        verification code from your authenticator,
+                                                                        click Reset Authenticator below the prompt.
+                                                                     2. Enter the 6-digit password sent to your email
+                                                                        address.
+                                                                     3. Using the authenticator app on your new
+                                                                        device, scan the QR code.
+
+              How do I recover my account if I forgot my             1. From the WCL sign-in page, enter your email
+              password and can't access my authenticator app?           address and click Forgot Your Password?
+                                                                     2. On the Let's Verify It's You page, click
+                                                                        Recover Account.
+                                                                     3. In the Recover Account pop-up,
+                                                                        acknowledge that you want to reset your
+                                                                        account.
+                                                                     4. Enter the 6-digit, one-time passcode sent to
+                                                                        your email and click Verify Code.
+                                                                     5. Enter and confirm a new WCL account
+                                                                        password.
+                                                                     6. From the Set Up Authentication Methods
+                                                                        page, enable an authenticator app for
+                                                                        multifactor authentication.
+
+              What if I can't access Workday Central Login or any If you can't access WCL, delete your browser
+              related links on the site?                          history, contact your customer administrator, and
+                                                                  sign in again.
+                                                                  If you tried clicking the Forgot Your Password?
+                                                                  link on the sign-in page, and it didn't work, clear
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                                  Workday Proprietary and Confidential
+                                                               | FAQ: Workday Central Login (WCL) Security Settings | 11
+
+
+
+                                                            the cookies and cache of your web browser and try
+                                                            again.
+                                                            Note: Workday collects cookies and other
+                                                            information about your activity on WCL.
+
+             Related Information
+             Tasks
+             Create a Workday Central Login (WCL) Account
+
+
+
+
+©2026 Workday, Inc. All rights reserved                                          Workday Proprietary and Confidential
+

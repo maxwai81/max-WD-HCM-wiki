@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "bbe6406a28464501",
+    "type": "split",
+    "children": [
+      {
+        "id": "5debe0c2c5e73513",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "77323e9092faa804",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bb14574b19f1c3ba",
+    "type": "split",
+    "children": [
+      {
+        "id": "d7bc03a1998f10e4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b37875a8b34fc9a1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "1b560ad8dbc3da6b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "40b8b0dc9ded8084",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "15f03314406cd16e",
+    "type": "split",
+    "children": [
+      {
+        "id": "ac8e9bf91d6c0b6a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f9f65eb9839f7176",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "4ce93ad8fc52bc1b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "cfd29f34953930b9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "d881217df26c893b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "a9f9ca3cf7bff5af",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "77323e9092faa804",
+  "lastOpenFiles": [
+    "raw/fulltext/usla.txt",
+    "raw/fulltext/umsa-us-can-v262.txt",
+    "raw/fulltext/Workday Disaster Recovery Plan.pdf.coredownload.pdf.txt",
+    "raw/fulltext/User-Guide-Workday-Worksheets.txt",
+    "raw/fulltext/User-Guide-Workday-Slides.txt",
+    "raw/fulltext/User-Guide-Workday-Prism-Analytics (1).txt",
+    "raw/fulltext/User-Guide-Workday-Notification-Designer (1).txt",
+    "raw/fulltext/User-Guide-Workday-Drive.txt",
+    "raw/fulltext/User-Guide-Workday-Docs-for-Layouts (1).txt",
+    "raw/fulltext/User-Guide-Workday-Discovery-Boards (1).txt",
+    "raw/fulltext/User-Guide-Workday-Central-Login.txt",
+    "wiki/concepts/Org-Studio-and-Mass-Actions.md",
+    "wiki/entities/Workday-Messaging.md",
+    "wiki/entities/Core-HCM.md",
+    "wiki/entities/Skills-Cloud.md",
+    "wiki/concepts/Agent-System-of-Record.md",
+    "wiki/concepts/Global-Payroll-Connect.md",
+    "wiki/concepts/Pay-Group.md",
+    "wiki/concepts/Reports-as-a-Service.md",
+    "wiki/concepts/Workday-Query-Language.md",
+    "wiki/concepts/Calculated-Fields.md",
+    "wiki/concepts/Worktags.md",
+    "wiki/concepts/Roles-Workday.md",
+    "wiki/concepts/Organizations-Workday.md",
+    "wiki/concepts/Workday-Key-Management-Service.md",
+    "wiki/concepts/Data-Privacy-Masking-Purging-Scrambling.md",
+    "wiki/concepts/Saml-Authentication.md",
+    "wiki/entities/Workday-Central-Login.md",
+    "wiki/concepts/Multifactor-Authentication.md",
+    "wiki/concepts/Authentication-Policy.md",
+    "wiki/concepts/Integration-System-User.md",
+    "wiki/concepts/Security-Group.md",
+    "wiki/concepts/Business-Process-Delegation.md",
+    "wiki/concepts/Business-Process-Framework.md",
+    "wiki/concepts/Recovery-Time-and-Point-Objectives.md",
+    "wiki/concepts/Service-Credit.md"
+  ]
+}
