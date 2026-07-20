@@ -19,6 +19,7 @@ This file governs all future interactions in this vault. Follow it exactly.
 | Wiki | `wiki/**` | The compounding knowledge base. Everything you write goes here (except navigation). |
 | Raw sources | `raw/**` | Immutable, human-owned source material (PDFs, clippings, exports). |
 | Assets | `raw/assets/` | Images/binaries referenced by raw sources or wiki pages. |
+| Memory | `memory/**` | Cross-session, cross-tool agent state (how to work), not domain knowledge. |
 
 ## Hard rules
 
@@ -41,6 +42,7 @@ wiki/sources/         One page per ingested raw source — summary + key claims 
 wiki/entities/        Concrete named things: modules, product areas, roles, integrations, orgs.
 wiki/concepts/        Abstract/policy terms: recurring ideas, mechanisms, configuration concepts.
 wiki/synthesis/       Cross-cutting write-ups that combine multiple sources/concepts/entities.
+memory/               Cross-session, cross-tool agent memory (see "Agent memory" below).
 ```
 
 ## Optional page headings
@@ -64,6 +66,25 @@ sources: [[[raw/File.pdf]], [[wiki/sources/Other-Page]]]
 tags: [hcm, <module-or-topic>]
 ---
 ```
+
+## Agent memory (cross-tool)
+
+`memory/` holds cross-session, cross-tool agent state — distinct from `wiki/`, which holds
+domain knowledge. Any agent working in this repo (Claude, Codex, etc.) should read and write
+here using the same convention, so continuity survives a tool switch.
+
+- At the start of a session, read `memory/MEMORY.md` first, then open any linked entries that
+  look relevant to the request at hand.
+- Write a new or updated entry in `memory/<slug>.md` (frontmatter: name, description, type,
+  updated) when you learn something durable about:
+  - `user` — who's driving this vault, their role, how they read/use it
+  - `feedback` — corrections or confirmations about how to work in this vault specifically
+  - `project` — in-flight ingest goals, deadlines, outstanding follow-ups
+  - `reference` — pointers to external systems relevant to sourcing (e.g. where a raw doc came from)
+- Do not put wiki-worthy domain claims here — those go through the normal Ingest workflow into
+  `wiki/`. Memory is about *how to work*, not *what Workday HCM does*.
+- Update `memory/MEMORY.md` (one line per entry) whenever an entry is added, changed, or removed.
+- Keep entries short and current — prune or edit stale ones rather than letting them accumulate.
 
 ## Workflows
 

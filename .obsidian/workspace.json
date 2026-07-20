@@ -178,6 +178,8 @@
   },
   "active": "77323e9092faa804",
   "lastOpenFiles": [
+    "memory/MEMORY.md",
+    "memory",
     "raw/fulltext/usla.txt",
     "raw/fulltext/umsa-us-can-v262.txt",
     "raw/fulltext/Workday Disaster Recovery Plan.pdf.coredownload.pdf.txt",
@@ -187,8 +189,6 @@
     "raw/fulltext/User-Guide-Workday-Notification-Designer (1).txt",
     "raw/fulltext/User-Guide-Workday-Drive.txt",
     "raw/fulltext/User-Guide-Workday-Docs-for-Layouts (1).txt",
-    "raw/fulltext/User-Guide-Workday-Discovery-Boards (1).txt",
-    "raw/fulltext/User-Guide-Workday-Central-Login.txt",
     "wiki/concepts/Org-Studio-and-Mass-Actions.md",
     "wiki/entities/Workday-Messaging.md",
     "wiki/entities/Core-HCM.md",
