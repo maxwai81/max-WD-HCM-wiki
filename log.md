@@ -126,3 +126,8 @@ Format, one block per event, newest at the bottom:
 - Extracted `pdftotext -layout` output for all 19 raw PDFs into new `raw/fulltext/*.txt`, a derived (non-citable) search aid so future Query-workflow drill-ins can `grep -ril` across all sources at once instead of guessing page ranges per PDF.
 - Documented the convention (and the note to regenerate on new/replaced raw sources) in wiki/overview.md.
 - touched: raw/fulltext/*.txt (new), wiki/overview.md
+
+## [2026-07-20] query | Homepage View Your Profile shortcut
+- Confirmed Workday delivers a Home "View Your Profile" card (Recommended For You) linking to View Worker Profile, plus profile-photo → View Profile and Quick Actions/Shortcuts alternatives.
+- Filed durable synthesis for customer FAQ-style "can we put View Profile on Home?"
+- touched: wiki/synthesis/Homepage-view-your-profile-shortcut.md, index.md

@@ -91,4 +91,4 @@ Catalog of the vault. Read this first before drilling into `wiki/`. Updated on e
 
 ## Synthesis
 
-_(none yet — will accumulate from future query workflows per [[CLAUDE.md]])_
+- [[wiki/synthesis/Homepage-view-your-profile-shortcut]] — delivered Home "View Your Profile" card + other profile access paths
